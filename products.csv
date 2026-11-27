@@ -1,0 +1,6 @@
+product_id,product_name,current_stock,safety_stock
+P101,Wireless Mouse,35,15
+P102,Keyboard,25,10
+P103,USB Cable,100,25
+P104,Laptop Stand,18,8
+P105,Headphones,22,12
